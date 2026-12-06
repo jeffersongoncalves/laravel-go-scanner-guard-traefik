@@ -2,6 +2,10 @@
 
 # Laravel Go Scanner Guard Traefik
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-traefik?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-traefik/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-traefik/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-traefik/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-scanner-guard-traefik?style=flat-square)](LICENSE.md)
+
 
 Traefik integration for [laravel-go-scanner-guard](https://github.com/jeffersongoncalves/laravel-go-scanner-guard). Hands your bans and `ip_blocklist` to Traefik as a deny-IP middleware, so Traefik rejects banned scanners before they reach any app behind it. One app's bans can protect every router that uses the middleware.
 
